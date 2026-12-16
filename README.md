@@ -1,5 +1,6 @@
 # Pan-Toasted Peanut Butter Banana Sandwich — crisp toast, melting peanut butter, jammy caramelised banana at 2 AM
 
+![make.fun competition](https://make.fun/badge/u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799.svg)
 ![rank](https://make.fun/badge/u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799/berkahmuse/snack1111-berkahmuse-2/rank.svg)
 ![reward](https://make.fun/badge/u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799/berkahmuse/snack1111-berkahmuse-2/reward.svg)
 
